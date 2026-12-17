@@ -1,7 +1,0 @@
-renpy.dissolve renpy.geometry
-renpy.texture
-renpy.dissolve renpy.dissolve
-renpy.ftl
-renpy.geometry renpy.solid
-renpy.geometry renpy.texture
-renpy.solid

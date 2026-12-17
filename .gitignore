@@ -1,3 +1,8 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Editor temp files and generated output
+*.tmp
+__pycache__/
+rl-pyserver/logs/
